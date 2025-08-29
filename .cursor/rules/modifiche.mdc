@@ -1,0 +1,8 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+Quando devi fare delle modifiche  o delle correzioni , se è  possibile, non scrivere nuovo codice per risolvere il problema,  ma modifica il  codice già esistente. 
+
+

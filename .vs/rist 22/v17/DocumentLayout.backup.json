@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nicola\\source\\repos\\rist 22\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|c:\\users\\nicola\\source\\repos\\rist 22\\formpizza.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|solutionrelative:formpizza.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|c:\\users\\nicola\\source\\repos\\rist 22\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|c:\\users\\nicola\\source\\repos\\rist 22\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|solutionrelative:form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|c:\\users\\nicola\\source\\repos\\rist 22\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|c:\\users\\nicola\\source\\repos\\rist 22\\rist 22.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|solutionrelative:rist 22.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|c:\\users\\nicola\\source\\repos\\rist 22\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|solutionrelative:form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|c:\\users\\nicola\\source\\repos\\rist 22\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|solutionrelative:form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|c:\\users\\nicola\\source\\repos\\rist 22\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|solutionrelative:form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|c:\\users\\nicola\\source\\repos\\rist 22\\form3.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|solutionrelative:form3.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|c:\\users\\nicola\\source\\repos\\rist 22\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{539126C9-0EE3-49DA-8010-8BFCD9109EAA}|rist 22.vbproj|solutionrelative:form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form3.vb",
+              "DocumentMoniker": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form3.vb",
+              "RelativeDocumentMoniker": "Form3.vb",
+              "ToolTip": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form3.vb",
+              "RelativeToolTip": "Form3.vb",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwBsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-13T18:17:38.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form4.vb",
+              "DocumentMoniker": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form4.vb",
+              "RelativeDocumentMoniker": "Form4.vb",
+              "ToolTip": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form4.vb",
+              "RelativeToolTip": "Form4.vb",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAawGUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-20T08:28:26.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form3.resx",
+              "DocumentMoniker": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form3.resx",
+              "RelativeDocumentMoniker": "Form3.resx",
+              "ToolTip": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form3.resx",
+              "RelativeToolTip": "Form3.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-06-18T08:09:54.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormPizza.vb",
+              "DocumentMoniker": "C:\\Users\\nicola\\source\\repos\\rist 22\\FormPizza.vb",
+              "RelativeDocumentMoniker": "FormPizza.vb",
+              "ToolTip": "C:\\Users\\nicola\\source\\repos\\rist 22\\FormPizza.vb",
+              "RelativeToolTip": "FormPizza.vb",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAqwF4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-25T17:30:09.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "rist 22",
+              "DocumentMoniker": "C:\\Users\\nicola\\source\\repos\\rist 22\\rist 22.vbproj",
+              "RelativeDocumentMoniker": "rist 22.vbproj",
+              "ToolTip": "C:\\Users\\nicola\\source\\repos\\rist 22\\rist 22.vbproj",
+              "RelativeToolTip": "rist 22.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2025-07-13T17:47:45.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.vb [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form1.vb [Progettazione]",
+              "RelativeToolTip": "Form1.vb [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-24T16:28:29.657Z",
+              "EditorCaption": " [Progettazione]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form1.vb",
+              "RelativeToolTip": "Form1.vb",
+              "ViewState": "AgIAAFUEAAAAAAAAAAAowFkEAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-14T17:43:21.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form5.vb",
+              "DocumentMoniker": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form5.vb",
+              "RelativeDocumentMoniker": "Form5.vb",
+              "ToolTip": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form5.vb",
+              "RelativeToolTip": "Form5.vb",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAawOQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-24T08:37:28.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form2.vb [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form2.vb",
+              "RelativeDocumentMoniker": "Form2.vb",
+              "ToolTip": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form2.vb [Progettazione]",
+              "RelativeToolTip": "Form2.vb [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-18T08:09:45.483Z",
+              "EditorCaption": " [Progettazione]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form3.vb [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form3.vb",
+              "RelativeDocumentMoniker": "Form3.vb",
+              "ToolTip": "C:\\Users\\nicola\\source\\repos\\rist 22\\Form3.vb [Progettazione]",
+              "RelativeToolTip": "Form3.vb [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-06-18T08:09:15.592Z",
+              "EditorCaption": " [Progettazione]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

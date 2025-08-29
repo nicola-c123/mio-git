@@ -1,0 +1,27 @@
+ANALISI ALLINEAMENTO COLONNE:
+
+Larghezze colonne:
+- colQta = 4 caratteri
+- colDescr = 24 caratteri  
+- colPrezzo = 9 caratteri
+- colTotale = 9 caratteri
+
+Struttura riga normale:
+[QTA][  ][DESCRIZIONE][PREZZO][TOTALE]
+ 4   2      24        9       9
+ |   |      |         |       |
+ 0   4      6         30      39
+
+Posizione totale: carattere 39
+
+ESEMPIO RIGA NORMALE:
+2     Spaghetti al pomodoro      8.50     17.00
+|     |                        |        |
+0     6                        30       39
+
+TOTALE GENERALE dovrebbe essere allineato alla posizione 39:
+TOTALE GENERALE:                               43.00 €
+|                                              |
+0                                              39
+
+PROBLEMA: Il totale non è allineato correttamente! 
