@@ -2,6 +2,7 @@ Imports System.Windows.Forms
 Imports System.Data.OleDb
 Imports System.Drawing
 Imports System.Drawing.Drawing2D
+Imports System.Globalization
 
 Public Class Form2
     ' ===== FUNZIONI PER PORTABILITÀ BASATA SU PERCENTUALI =====
@@ -495,7 +496,8 @@ Public Class Form2
             .FlatStyle = FlatStyle.Flat,
             .BackColor = Color.FromArgb(255, 255, 230, 140),
             .ForeColor = Color.Black,
-            .Font = New Font("Arial", GetHeight(0.015), FontStyle.Bold)
+            .Font = New Font("Arial", GetHeight(0.015), FontStyle.Bold),
+            .CausesValidation = False
         }
         AddHandler btnTastiera.Click, AddressOf BtnTastiera_Click
         Me.Controls.Add(btnTastiera)
@@ -532,7 +534,8 @@ Public Class Form2
             .Location = New Point(tastieraX, tastieraY),
             .BackColor = Color.FromArgb(255, 255, 230, 140),
             .BorderStyle = BorderStyle.FixedSingle,
-            .Visible = False
+            .Visible = False,
+            .CausesValidation = False
         }
         
         ' Aggiungi al form stesso
@@ -605,7 +608,8 @@ Public Class Form2
                     .BackColor = Color.FromArgb(255, 248, 220),
                     .ForeColor = Color.Black,
                     .Font = New Font("Arial", numericFontSize, FontStyle.Regular),
-                    .TabStop = False
+                    .TabStop = False,
+                    .CausesValidation = False
                 }
                 AddHandler b.Click, AddressOf TastoTastiera_Click
                 AddHandler b.MouseDown, AddressOf KeyboardButton_MouseDown
@@ -626,7 +630,8 @@ Public Class Form2
                     .BackColor = Color.FromArgb(255, 248, 220),
                     .ForeColor = Color.Black,
                     .Font = New Font("Arial", numericFontSize, FontStyle.Regular),
-                    .TabStop = False
+                    .TabStop = False,
+                    .CausesValidation = False
                 }
                 AddHandler b.Click, AddressOf TastoTastiera_Click
                 AddHandler b.MouseDown, AddressOf KeyboardButton_MouseDown
@@ -647,7 +652,8 @@ Public Class Form2
                     .BackColor = Color.FromArgb(255, 248, 220),
                     .ForeColor = Color.Black,
                     .Font = New Font("Arial", numericFontSize, FontStyle.Regular),
-                    .TabStop = False
+                    .TabStop = False,
+                    .CausesValidation = False
                 }
                 AddHandler b.Click, AddressOf TastoTastiera_Click
                 AddHandler b.MouseDown, AddressOf KeyboardButton_MouseDown
@@ -669,7 +675,8 @@ Public Class Form2
                 .BackColor = Color.FromArgb(255, 248, 220),
                 .ForeColor = Color.Black,
                 .Font = New Font("Arial", numericFontSize, FontStyle.Regular),
-                .TabStop = False
+                .TabStop = False,
+                .CausesValidation = False
             }
             AddHandler b0.Click, AddressOf TastoTastiera_Click
             AddHandler b0.MouseDown, AddressOf KeyboardButton_MouseDown
@@ -685,7 +692,8 @@ Public Class Form2
                 .BackColor = Color.FromArgb(255, 248, 220),
                 .ForeColor = Color.Black,
                 .Font = New Font("Arial", Math.Max(8, numericFontSize - 2), FontStyle.Regular),
-                .TabStop = False
+                .TabStop = False,
+                .CausesValidation = False
             }
             AddHandler bABC.Click, Sub()
                                        isNumericMode = False
@@ -704,7 +712,8 @@ Public Class Form2
                 .FlatStyle = FlatStyle.Flat,
                 .BackColor = Color.FromArgb(255, 248, 220),
                 .ForeColor = Color.Black,
-                .TabStop = False
+                .TabStop = False,
+                .CausesValidation = False
             }
             Try
                 Dim delImg2 = Image.FromFile("C:\\rist_22\\canc.gif")
@@ -747,7 +756,8 @@ Public Class Form2
                         .ForeColor = Color.Black,
                     .Font = New Font("Arial", qwertyFontSize, FontStyle.Regular),
                     .Tag = If(isShiftMode, ch.ToUpper(), ch),
-                    .TabStop = False
+                    .TabStop = False,
+                    .CausesValidation = False
                     }
                     AddHandler btn.Click, AddressOf TastoTastiera_Click
                 AddHandler btn.MouseDown, AddressOf KeyboardButton_MouseDown
@@ -769,7 +779,8 @@ Public Class Form2
                         .ForeColor = Color.Black,
                     .Font = New Font("Arial", qwertyFontSize, FontStyle.Regular),
                     .Tag = If(isShiftMode, ch.ToUpper(), ch),
-                    .TabStop = False
+                    .TabStop = False,
+                    .CausesValidation = False
                     }
                     AddHandler btn.Click, AddressOf TastoTastiera_Click
                     AddHandler btn.MouseDown, AddressOf KeyboardButton_MouseDown
@@ -783,6 +794,7 @@ Public Class Form2
             x = (pnlTastiera.Width - w3) \ 2
             For Each ch In riga3
                 Dim btn As New Button
+                btn.CausesValidation = False
                 If ch = "SHIFT" Then
                     btn.Tag = "SHIFT"
                     btn.Size = New Size(specialW, buttonHeight)
@@ -852,7 +864,8 @@ Public Class Form2
                 .BackColor = Color.FromArgb(255, 248, 220),
                 .ForeColor = Color.Black,
                 .Tag = "TAB",
-                .TabStop = False
+                .TabStop = False,
+                .CausesValidation = False
             }
             Try
                 Dim tabImg = Image.FromFile("C:\rist_22\tab.gif")
@@ -875,7 +888,8 @@ Public Class Form2
                 .ForeColor = Color.Black,
                 .Font = New Font("Arial", qwertyFontSize, FontStyle.Regular),
                 .Tag = "123",
-                .TabStop = False
+                .TabStop = False,
+                .CausesValidation = False
             }
             AddHandler btn123.Click, Sub()
                                         isNumericMode = Not isNumericMode
@@ -894,7 +908,8 @@ Public Class Form2
                 .ForeColor = Color.Black,
                 .Font = New Font("Arial", qwertyFontSize, FontStyle.Regular),
                 .Tag = " ",
-                .TabStop = False
+                .TabStop = False,
+                .CausesValidation = False
             }
             AddHandler btnSpace.Click, AddressOf TastoTastiera_Click
             AddHandler btnSpace.MouseDown, AddressOf KeyboardButton_MouseDown
@@ -909,7 +924,8 @@ Public Class Form2
                 .BackColor = Color.FromArgb(255, 248, 220),
                 .ForeColor = Color.Black,
                 .Tag = "ENTER",
-                .TabStop = False
+                .TabStop = False,
+                .CausesValidation = False
             }
             Try
                 Dim enterImg = Image.FromFile("C:\rist_22\enter.gif")
@@ -1040,6 +1056,44 @@ Public Class Form2
         ' --- SCRITTURA ALLA POSIZIONE DEL CURSORE ---
         Dim tx As TextBox = TryCast(dgvMenu.EditingControl, TextBox)
         If tx IsNot Nothing Then
+            ' Gestione dedicata per celle valuta (colonne "prezzo" o formato C*)
+            Dim isCurrency As Boolean = False
+            If dgvMenu.CurrentCell IsNot Nothing AndAlso dgvMenu.CurrentCell.OwningColumn IsNot Nothing Then
+                Dim fmt As String = dgvMenu.CurrentCell.OwningColumn.DefaultCellStyle.Format
+                If Not String.IsNullOrEmpty(fmt) AndAlso fmt.StartsWith("C", StringComparison.OrdinalIgnoreCase) Then isCurrency = True
+                If Not isCurrency AndAlso dgvMenu.CurrentCell.OwningColumn.Name.ToLower().Contains("prezzo") Then isCurrency = True
+            End If
+
+            If isCurrency Then
+                If carattere = "ENTER" Then
+                    SendKeys.Send("{ENTER}")
+                    Return
+                ElseIf carattere = "DEL" Then
+                    Dim digitsOnly As String = New String(tx.Text.Where(Function(ch) Char.IsDigit(ch)).ToArray())
+                    If digitsOnly.Length > 0 Then digitsOnly = digitsOnly.Substring(0, digitsOnly.Length - 1)
+                    Dim value As Decimal = 0D
+                    If digitsOnly.Length > 0 Then Decimal.TryParse(digitsOnly, value)
+                    tx.Text = value.ToString("C2", CultureInfo.CurrentCulture)
+                    tx.SelectionStart = tx.TextLength
+                    tx.SelectionLength = 0
+                    lastCaretPos = tx.SelectionStart
+                    Return
+                ElseIf carattere.Length = 1 AndAlso Char.IsDigit(carattere, 0) Then
+                    Dim digitsOnly As String = New String(tx.Text.Where(Function(ch) Char.IsDigit(ch)).ToArray())
+                    digitsOnly &= carattere
+                    Dim value As Decimal = 0D
+                    If digitsOnly.Length > 0 Then Decimal.TryParse(digitsOnly, value)
+                    tx.Text = value.ToString("C2", CultureInfo.CurrentCulture)
+                    tx.SelectionStart = tx.TextLength
+                    tx.SelectionLength = 0
+                    lastCaretPos = tx.SelectionStart
+                    Return
+                Else
+                    ' Altri caratteri ignorati sulle celle valuta
+                    Return
+                End If
+            End If
+
             If carattere = "ENTER" Then
                 SendKeys.Send("{ENTER}")
             Else
@@ -1049,7 +1103,7 @@ Public Class Form2
                     tx.SelectionStart = target : tx.SelectionLength = 0
                 ElseIf tx.SelectionLength = 0 AndAlso lastCaretPos >= 0 AndAlso lastCaretPos <= tx.TextLength Then
                     tx.SelectionStart = lastCaretPos
-            End If
+                End If
                 Dim pos As Integer = tx.SelectionStart
                 If tx.SelectionLength > 0 Then tx.Text = tx.Text.Remove(pos, tx.SelectionLength)
                 tx.Text = tx.Text.Insert(pos, carattere)
@@ -1069,7 +1123,40 @@ Public Class Form2
         If dgvMenu.CurrentCell IsNot Nothing Then
             dgvMenu.BeginEdit(True)
             Dim tx2 As TextBox = TryCast(dgvMenu.EditingControl, TextBox)
-            If tx2 IsNot Nothing Then
+            If tx2 Is Not Nothing Then
+                ' Gestione dedicata per celle valuta anche nel fallback
+                Dim isCurrency2 As Boolean = False
+                If dgvMenu.CurrentCell IsNot Nothing AndAlso dgvMenu.CurrentCell.OwningColumn IsNot Nothing Then
+                    Dim fmt2 As String = dgvMenu.CurrentCell.OwningColumn.DefaultCellStyle.Format
+                    If Not String.IsNullOrEmpty(fmt2) AndAlso fmt2.StartsWith("C", StringComparison.OrdinalIgnoreCase) Then isCurrency2 = True
+                    If Not isCurrency2 AndAlso dgvMenu.CurrentCell.OwningColumn.Name.ToLower().Contains("prezzo") Then isCurrency2 = True
+                End If
+
+                If isCurrency2 Then
+                    If carattere = "ENTER" Then
+                        SendKeys.Send("{ENTER}")
+                    ElseIf carattere = "DEL" Then
+                        Dim digitsOnly As String = New String(tx2.Text.Where(Function(ch) Char.IsDigit(ch)).ToArray())
+                        If digitsOnly.Length > 0 Then digitsOnly = digitsOnly.Substring(0, digitsOnly.Length - 1)
+                        Dim value As Decimal = 0D
+                        If digitsOnly.Length > 0 Then Decimal.TryParse(digitsOnly, value)
+                        tx2.Text = value.ToString("C2", CultureInfo.CurrentCulture)
+                        tx2.SelectionStart = tx2.TextLength
+                        tx2.SelectionLength = 0
+                        lastCaretPos = tx2.SelectionStart
+                    ElseIf carattere.Length = 1 AndAlso Char.IsDigit(carattere, 0) Then
+                        Dim digitsOnly As String = New String(tx2.Text.Where(Function(ch) Char.IsDigit(ch)).ToArray())
+                        digitsOnly &= carattere
+                        Dim value As Decimal = 0D
+                        If digitsOnly.Length > 0 Then Decimal.TryParse(digitsOnly, value)
+                        tx2.Text = value.ToString("C2", CultureInfo.CurrentCulture)
+                        tx2.SelectionStart = tx2.TextLength
+                        tx2.SelectionLength = 0
+                        lastCaretPos = tx2.SelectionStart
+                    End If
+                    Return
+                End If
+
                 If carattere = "ENTER" Then
                     SendKeys.Send("{ENTER}")
                 Else
